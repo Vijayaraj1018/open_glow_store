@@ -1,0 +1,8 @@
+.env
+open_glow.db
+errors.log*
+.secret_key
+__pycache__/
+static/uploads/*
+!static/uploads/.keep
+venv/
